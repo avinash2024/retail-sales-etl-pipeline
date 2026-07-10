@@ -1,0 +1,11 @@
+OrderID,Customer,Product,Quantity,Price,OrderDate
+1001,John,Laptop,1,1200,2026-01-10
+1002,Alice,Mouse,2,25,2026-01-11
+1003,Bob,Keyboard,1,45,2026-01-11
+1004,David,Monitor,2,300,2026-01-12
+1005,Eva,Headphones,3,80,2026-01-12
+1006,Frank,Laptop,1,1200,2026-01-13
+1007,Grace,Mouse,4,25,2026-01-13
+1008,Harry,Keyboard,2,45,2026-01-14
+1009,Ivy,Monitor,1,300,2026-01-14
+1010,Jack,Headphones,2,80,2026-01-15
